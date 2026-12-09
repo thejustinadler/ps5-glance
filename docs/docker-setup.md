@@ -12,9 +12,9 @@ For most installs, start with the commands in the [main README](../README.md). R
 
 ## Custom cinematic banners
 
-![Three sample 192 × 32 banners with a title logo on the left and cinematic artwork on the right](cinematic-gallery.png)
+<img src="../banners/grand-theft-auto-vi.png" alt="Grand Theft Auto VI banner" width="192" height="32">
 
-*These examples use fictional titles and original art. Publisher artwork is not included.*
+*The GTA VI banner is included in the pack and appears in the default Docker demo. The steps below replace bundled art with your own local PNG.*
 
 This is optional and uses **your local image files only**. Use artwork you have permission to use. The bundled open-source art stays intact. The private files are excluded from both Git and the image build context.
 

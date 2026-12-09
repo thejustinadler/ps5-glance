@@ -2,9 +2,18 @@
 
 A small, self-hosted service that turns your current PS5 game into a **192 × 32 pixel banner** for a Glance Scroll. Includes a demo that runs without a PlayStation account. This is an independent project, not a Sony or Glance app.
 
-![Cinematic Glance Scroll banners: a snowy valley, a night circuit, and a desert landing](docs/cinematic-gallery.png)
+<p>
+<img src="banners/grand-theft-auto-vi.png" alt="Grand Theft Auto VI banner" width="192" height="32">
+<img src="banners/astro-bot.png" alt="Astro Bot banner" width="192" height="32">
+<img src="banners/gran-turismo-7.png" alt="Gran Turismo 7 banner" width="192" height="32">
+</p>
+<p>
+<img src="banners/elden-ring.png" alt="Elden Ring banner" width="192" height="32">
+<img src="banners/ghost-of-yotei.png" alt="Ghost of Yōtei banner" width="192" height="32">
+<img src="banners/marvel-s-spider-man-2.png" alt="Marvel's Spider-Man 2 banner" width="192" height="32">
+</p>
 
-*The new cinematic style, shown with original sample art. The downloadable pack contains the [bundled illustrated banners](docs/banner-gallery.png).*
+*Six 192 × 32 banners from the downloadable pack, shown at their original size.*
 
 **189 included banners** · [Download the banner pack](banner-pack.zip) · [Asset credits and provenance](ASSETS.md) · [Metacritic PS5 Top 100 snapshot](docs/metacritic-ps5-top-100.json)
 

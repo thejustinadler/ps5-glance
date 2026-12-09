@@ -3,7 +3,7 @@ WORKDIR /app
 COPY requirements.txt .
 RUN pip install --no-cache-dir -r requirements.txt \
  && mkdir -p /state && chown 10001:10001 /state
-COPY app.py .
+COPY app.py render-cinematic.py ./
 COPY banners/ banners/
 ENV PYTHONUNBUFFERED=1 PYTHONDONTWRITEBYTECODE=1
 USER 10001:10001

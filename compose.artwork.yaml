@@ -1,0 +1,12 @@
+# Optional: put local PNGs and manifest.json in ./custom-banners first.
+services:
+  renderer:
+    environment:
+      CUSTOM_BANNER_DIR: /custom-banners
+    volumes:
+      - type: bind
+        source: ./custom-banners
+        target: /custom-banners
+        read_only: true
+        bind:
+          create_host_path: false

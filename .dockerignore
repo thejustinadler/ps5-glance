@@ -7,3 +7,4 @@
 !banners/
 !banners/*.png
 !banners/manifest.json
+!render-cinematic.py

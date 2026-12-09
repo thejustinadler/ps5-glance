@@ -6,20 +6,21 @@ A small, self-hosted service that turns your current PS5 game into a **192 × 32
 
 **189 included banners** · [Download the banner pack](banner-pack.zip) · [Asset credits and provenance](ASSETS.md) · [Metacritic PS5 Top 100 snapshot](docs/metacritic-ps5-top-100.json)
 
-## Quick start: no PlayStation account needed
+## 1. Run the Docker demo
 
-1. Install Docker and Docker Compose, then clone or download this repository.
-2. Run:
+You need Docker with the Compose plugin. On a Mac or Windows PC, start Docker Desktop first. On Linux, verify that `docker compose version` works. On a Synology NAS, use Container Manager and the [NAS setup guide](docs/docker-setup.md#synology-nas).
 
-   ```sh
-   docker compose up -d --build
-   ```
+```sh
+git clone https://github.com/thejustinadler/ps5-glance.git
+cd ps5-glance
+cp .env.example .env
+docker compose up -d --build
+docker compose ps
+```
 
-3. Open [the demo banner](http://127.0.0.1:8080/now-playing.png) on the host. By default it shows the included GTA VI illustration as a demo. Pick another banner by setting `DEMO_TITLE` to a title from [the manifest](banners/manifest.json) in a local `.env` file and running `docker compose up -d` again.
+Open [the demo PNG](http://127.0.0.1:8080/now-playing.png) on the Docker host. It shows a bundled GTA VI illustration and does not require an account. If port 8080 is busy, change `HOST_PORT` in `.env`, run `docker compose up -d`, and open the new port.
 
-The initial binding is loopback only. Nothing accesses PSN until the live profile is explicitly enabled.
-
-## Show it on your Scroll
+## 2. Add the private app to Glance
 
 Set `BIND_IP` in `.env` to your Docker host’s **specific home-network IPv4 address**. Use a trusted network and restrict access to your home subnet with the host's firewall. Do not port-forward it or publish it via a reverse proxy or tunnel. Run `docker compose up -d` again and check that the PNG opens from a second device on the same network.
 
@@ -27,7 +28,7 @@ In Glance Setup, go to **Apps → Private Apps → +** and enter `http://<your-L
 
 [Glance’s Private Apps docs](https://glance-led.dev/docs/private-apps/) describe support for PNGs fetched over plain HTTP and the URL stored by Glance. The product can require a URL it can validate during setup: direct LAN URLs may not be accepted on all app/firmware versions. Check the documentation or ask Glance about LAN compatibility rather than opening your home network to the internet. An advanced option is [split DNS with a public placeholder](docs/glance-lan.md). A Private App is not encrypted; anyone who can reach the image endpoint can see the game title.
 
-## Opt in to your live PS5 presence
+## 3. Connect your own PS5 account (optional)
 
 The optional adapter uses the unofficial [psn-api](https://github.com/achievements-app/psn-api) library. Review that project and Sony’s applicable terms before enabling it. Sony can change its endpoints or authorization at any time. Demo mode is fully functional without this step.
 
@@ -45,15 +46,13 @@ The poller sends requests only to the specific Sony authentication endpoints and
 
 To use the demo again, stop and remove the poller with `docker compose --profile live rm -sf psn`, set `MODE=demo`, and run `docker compose up -d`. Remove your token file when you no longer need live mode.
 
-## Add a banner
+## 4. Add your own cinematic artwork (optional)
 
-Place an image you own or have permission to distribute in `banners/`. It must be a still PNG, exactly **192 × 32 pixels**. Add it to `banners/manifest.json`:
+![Three fictional examples of the local cinematic layout: a snowy valley, a night circuit, and a desert landing](docs/cinematic-gallery.png)
 
-```json
-{"games":[{"title":"Example Game","file":"example.png","aliases":["Example Game Deluxe"]}]}
-```
+*The cinematic preview uses original fictional scenes and logos. Real publisher art is not bundled.*
 
-Title and alias matching is case-insensitive, with spacing and punctuation normalized; it does not use fuzzy matching. Unmatched games display text instead. Rebuild to load newly added assets.
+The 189 bundled banners are original project artwork. The [local artwork guide](docs/docker-setup.md#custom-cinematic-banners) shows how to combine a PNG logo and game image you are allowed to use, render a sharp 192 × 32 banner inside Docker, and override a game without modifying the bundled pack. The app never downloads game artwork for you. Keep your source files and completed overlays out of Git.
 
 ## If it isn’t working
 
@@ -62,6 +61,6 @@ Title and alias matching is case-insensitive, with spacing and punctuation norma
 | Nothing loads | Open `/healthz` on the host. Verify `BIND_IP`, port, firewall and that both devices are on the same network. Do not open a router port. |
 | Glance won’t accept the URL | Confirm it's plain HTTP and returns a 192 × 32 PNG. A working browser URL does not guarantee Glance’s setup validator accepts it. See [Private Apps](https://glance-led.dev/docs/private-apps/). |
 | “Status unavailable” in live mode | Check that the live profile is started, the token file is readable by the poller, and your account is signed in. Status older than 90 seconds is discarded. If the token expires, replace it and recreate the poller: `docker compose --profile live up -d --force-recreate psn`. |
-| Wrong or missing banner | Check the exact title spelling provided by PSN and add an explicit alias, then rebuild. Some regions or editions report a different name. |
+| Wrong or missing banner | Check the exact title spelling provided by PSN and add an explicit alias, then restart the renderer. Some regions or editions report a different name. |
 
 Tests use sample data only: `python -m unittest discover -s tests` (after installing `requirements.txt`) and `node --test tests/poller.test.mjs`.

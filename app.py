@@ -125,6 +125,12 @@ if __name__ == "__main__":
     if mode not in ("demo", "live"):
         raise SystemExit("MODE must be demo or live")
     banners = load_banners(ASSETS)
+    if local := os.environ.get("CUSTOM_BANNER_DIR"):
+        overrides = load_banners(Path(local))
+        # An override for a known title also replaces its bundled aliases.
+        replacement = {banners[k]: v for k, v in overrides.items() if k in banners}
+        banners = {k: overrides.get(k, replacement.get(v, v)) for k, v in banners.items()}
+        banners.update(overrides)
     with ThreadingHTTPServer(("0.0.0.0", 8080), make_handler(
         banners, mode, os.environ.get("DEMO_TITLE", "Example Game")[:120]
     )) as server:

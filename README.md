@@ -2,7 +2,9 @@
 
 A small, self-hosted service that turns your current PS5 game into a **192 × 32 pixel banner** for a Glance Scroll. Includes a demo that runs without a PlayStation account. This is an independent project, not a Sony or Glance app.
 
-![Twelve sample game banners](docs/banner-gallery.png)
+![Cinematic Glance Scroll banners: a snowy valley, a night circuit, and a desert landing](docs/cinematic-gallery.png)
+
+*The new cinematic style, shown with original sample art. The downloadable pack contains the [bundled illustrated banners](docs/banner-gallery.png).*
 
 **189 included banners** · [Download the banner pack](banner-pack.zip) · [Asset credits and provenance](ASSETS.md) · [Metacritic PS5 Top 100 snapshot](docs/metacritic-ps5-top-100.json)
 
@@ -47,10 +49,6 @@ The poller sends requests only to the specific Sony authentication endpoints and
 To use the demo again, stop and remove the poller with `docker compose --profile live rm -sf psn`, set `MODE=demo`, and run `docker compose up -d`. Remove your token file when you no longer need live mode.
 
 ## 4. Add your own cinematic artwork (optional)
-
-![Three fictional examples of the local cinematic layout: a snowy valley, a night circuit, and a desert landing](docs/cinematic-gallery.png)
-
-*The cinematic preview uses original fictional scenes and logos. Real publisher art is not bundled.*
 
 The 189 bundled banners are original project artwork. The [local artwork guide](docs/docker-setup.md#custom-cinematic-banners) shows how to combine a PNG logo and game image you are allowed to use, render a sharp 192 × 32 banner inside Docker, and override a game without modifying the bundled pack. The app never downloads game artwork for you. Keep your source files and completed overlays out of Git.
 

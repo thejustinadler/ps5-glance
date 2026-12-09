@@ -3,21 +3,21 @@
 A small, self-hosted service that turns your current PS5 game into a **192 × 32 pixel banner** for a Glance Scroll. Includes a demo that runs without a PlayStation account. This is an independent project, not a Sony or Glance app.
 
 <p>
-<img src="banners/grand-theft-auto-vi.png" alt="Grand Theft Auto VI banner" width="192" height="32">
-<img src="banners/astro-bot.png" alt="Astro Bot banner" width="192" height="32">
-<img src="banners/gran-turismo-7.png" alt="Gran Turismo 7 banner" width="192" height="32">
+<img src="docs/game-art-previews/marvel-s-spider-man-2.png" alt="Marvel’s Spider-Man 2 game-art preview" width="192" height="32">
+<img src="docs/game-art-previews/elden-ring.png" alt="Elden Ring game-art preview" width="192" height="32">
+<img src="docs/game-art-previews/ghost-of-yotei.png" alt="Ghost of Yōtei game-art preview" width="192" height="32">
 </p>
 <p>
-<img src="banners/elden-ring.png" alt="Elden Ring banner" width="192" height="32">
-<img src="banners/ghost-of-yotei.png" alt="Ghost of Yōtei banner" width="192" height="32">
-<img src="banners/marvel-s-spider-man-2.png" alt="Marvel's Spider-Man 2 banner" width="192" height="32">
+<img src="docs/game-art-previews/gran-turismo-7.png" alt="Gran Turismo 7 game-art preview" width="192" height="32">
+<img src="docs/game-art-previews/horizon-forbidden-west.png" alt="Horizon Forbidden West game-art preview" width="192" height="32">
+<img src="docs/game-art-previews/god-of-war-ragnarok.png" alt="God of War Ragnarök game-art preview" width="192" height="32">
 </p>
 
-*Six included 192 × 32 fallback illustrations, shown at their original size. These are project illustrations, not official game art.*
+*Game-art previews showing the actual game logos and imagery. These examples are not included in the downloadable fallback pack. [Artwork credits](docs/game-art-previews/README.md).*
 
-**189 cinematic banners** · [Download the banner pack](banner-pack.zip) · [Asset credits and provenance](ASSETS.md) · [Metacritic PS5 Top 100 snapshot](docs/metacritic-ps5-top-100.json)
+**189 fallback illustrations** · [Download the fallback pack](banner-pack.zip) · [Asset credits and provenance](ASSETS.md) · [Metacritic PS5 Top 100 snapshot](docs/metacritic-ps5-top-100.json)
 
-**Want the real game logo and art?** [Build a local overlay pack](docs/docker-setup.md#batch-build-local-game-art). Supply your own source images or approved banners; the builder works offline.
+[See the bundled fallback illustrations](docs/banner-gallery.png). **Want to build a banner from your own game art?** [Build a local overlay pack](docs/docker-setup.md#batch-build-local-game-art). Supply your own source images or approved banners; the builder works offline.
 
 ## 1. Run the Docker demo
 

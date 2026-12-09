@@ -1,0 +1,9 @@
+**
+!app.py
+!requirements.txt
+!package.json
+!package-lock.json
+!poller.mjs
+!banners/
+!banners/*.png
+!banners/manifest.json

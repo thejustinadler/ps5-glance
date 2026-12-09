@@ -1,0 +1,41 @@
+services:
+  renderer:
+    build:
+      context: .
+      target: renderer
+    init: true
+    restart: unless-stopped
+    environment:
+      MODE: ${MODE:-demo}
+      DEMO_TITLE: ${DEMO_TITLE:-Grand Theft Auto VI}
+    ports:
+      - "${BIND_IP:-127.0.0.1}:${HOST_PORT:-8080}:8080"
+    read_only: true
+    cap_drop: [ALL]
+    security_opt: [no-new-privileges:true]
+    volumes:
+      - state:/state:ro
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8080/healthz', timeout=2)"]
+      interval: 30s
+      timeout: 3s
+  psn:
+    profiles: [live]
+    build:
+      context: .
+      target: poller
+    init: true
+    restart: unless-stopped
+    read_only: true
+    cap_drop: [ALL]
+    security_opt: [no-new-privileges:true]
+    volumes:
+      - state:/state
+      - type: bind
+        source: ${PSN_TOKEN_FILE:-./secrets/npsso}
+        target: /run/secrets/psn_npsso
+        read_only: true
+        bind:
+          create_host_path: false
+volumes:
+  state:

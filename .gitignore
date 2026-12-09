@@ -1,0 +1,10 @@
+.env
+.env.*
+!.env.example
+secrets/
+state/
+node_modules/
+__pycache__/
+*.pyc
+*.log
+.DS_Store

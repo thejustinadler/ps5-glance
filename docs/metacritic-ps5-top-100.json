@@ -1,0 +1,707 @@
+{
+  "source": "https://www.metacritic.com/browse/game/ps5/all/all-time/metascore/",
+  "snapshot_utc": "2026-12-09",
+  "scope": "First 100 published entries in PS5 all-time order, pages 1–5; tied ranks are preserved.",
+  "entries": [
+    {
+      "rank": 1,
+      "title": "Grand Theft Auto VI",
+      "metascore": 99,
+      "file": "grand-theft-auto-vi.png",
+      "added": false
+    },
+    {
+      "rank": 2,
+      "title": "Elden Ring",
+      "metascore": 96,
+      "file": "elden-ring.png",
+      "added": false
+    },
+    {
+      "rank": 3,
+      "title": "Baldur's Gate 3",
+      "metascore": 96,
+      "file": "baldur-s-gate-3.png",
+      "added": true
+    },
+    {
+      "rank": 4,
+      "title": "Astro Bot",
+      "metascore": 94,
+      "file": "astro-bot.png",
+      "added": true
+    },
+    {
+      "rank": 5,
+      "title": "Elden Ring: Shadow of the Erdtree",
+      "metascore": 94,
+      "file": "elden-ring-shadow-of-the-erdtree.png",
+      "added": true
+    },
+    {
+      "rank": 6,
+      "title": "Hades II",
+      "metascore": 94,
+      "file": "hades-ii.png",
+      "added": true
+    },
+    {
+      "rank": 7,
+      "title": "The Witcher 3: Wild Hunt - Complete Edition",
+      "metascore": 94,
+      "file": "the-witcher-3-wild-hunt-complete-edition.png",
+      "added": true
+    },
+    {
+      "rank": 8,
+      "title": "Metaphor: ReFantazio",
+      "metascore": 94,
+      "file": "metaphor-refantazio.png",
+      "added": true
+    },
+    {
+      "rank": 9,
+      "title": "God of War: Ragnarok",
+      "metascore": 94,
+      "file": "god-of-war-ragnarok.png",
+      "added": false
+    },
+    {
+      "rank": 10,
+      "title": "Hades",
+      "metascore": 93,
+      "file": "hades.png",
+      "added": true
+    },
+    {
+      "rank": 10,
+      "title": "The Witcher 3: Wild Hunt - Remastered",
+      "metascore": 93,
+      "file": "the-witcher-3-wild-hunt-remastered.png",
+      "added": false
+    },
+    {
+      "rank": 12,
+      "title": "Tetris Effect: Connected",
+      "metascore": 93,
+      "file": "tetris-effect-connected.png",
+      "added": true
+    },
+    {
+      "rank": 13,
+      "title": "Resident Evil 4",
+      "metascore": 93,
+      "file": "resident-evil-4.png",
+      "added": true
+    },
+    {
+      "rank": 14,
+      "title": "Clair Obscur: Expedition 33",
+      "metascore": 92,
+      "file": "clair-obscur-expedition-33.png",
+      "added": false
+    },
+    {
+      "rank": 15,
+      "title": "Hollow Knight: Silksong",
+      "metascore": 92,
+      "file": "hollow-knight-silksong.png",
+      "added": true
+    },
+    {
+      "rank": 16,
+      "title": "Final Fantasy VII Rebirth",
+      "metascore": 92,
+      "file": "final-fantasy-vii-rebirth.png",
+      "added": false
+    },
+    {
+      "rank": 17,
+      "title": "Forza Horizon 5",
+      "metascore": 92,
+      "file": "forza-horizon-5.png",
+      "added": false
+    },
+    {
+      "rank": 18,
+      "title": "Street Fighter 6",
+      "metascore": 92,
+      "file": "street-fighter-6.png",
+      "added": true
+    },
+    {
+      "rank": 19,
+      "title": "Demon's Souls",
+      "metascore": 92,
+      "file": "demon-s-souls.png",
+      "added": true
+    },
+    {
+      "rank": 20,
+      "title": "Slay The Princess - The Pristine Cut",
+      "metascore": 91,
+      "file": "slay-the-princess-the-pristine-cut.png",
+      "added": true
+    },
+    {
+      "rank": 20,
+      "title": "Big Walk",
+      "metascore": 91,
+      "file": "big-walk.png",
+      "added": false
+    },
+    {
+      "rank": 22,
+      "title": "Mina the Hollower",
+      "metascore": 91,
+      "file": "mina-the-hollower.png",
+      "added": true
+    },
+    {
+      "rank": 23,
+      "title": "Split Fiction",
+      "metascore": 91,
+      "file": "split-fiction.png",
+      "added": false
+    },
+    {
+      "rank": 24,
+      "title": "Persona 5 Royal",
+      "metascore": 91,
+      "file": "persona-5-royal.png",
+      "added": true
+    },
+    {
+      "rank": 25,
+      "title": "DOOM: The Dark Ages - Revelations",
+      "metascore": 91,
+      "file": "doom-the-dark-ages-revelations.png",
+      "added": true
+    },
+    {
+      "rank": 25,
+      "title": "DAVE THE DIVER",
+      "metascore": 91,
+      "file": "dave-the-diver.png",
+      "added": true
+    },
+    {
+      "rank": 27,
+      "title": "Rogue Legacy 2",
+      "metascore": 90,
+      "file": "rogue-legacy-2.png",
+      "added": true
+    },
+    {
+      "rank": 28,
+      "title": "Citizen Sleeper 2: Starward Vector",
+      "metascore": 90,
+      "file": "citizen-sleeper-2-starward-vector.png",
+      "added": true
+    },
+    {
+      "rank": 29,
+      "title": "Destiny 2: The Final Shape",
+      "metascore": 90,
+      "file": "destiny-2-the-final-shape.png",
+      "added": true
+    },
+    {
+      "rank": 30,
+      "title": "Marvel's Spider-Man 2",
+      "metascore": 90,
+      "file": "marvel-s-spider-man-2.png",
+      "added": false
+    },
+    {
+      "rank": 31,
+      "title": "Balatro",
+      "metascore": 90,
+      "file": "balatro.png",
+      "added": false
+    },
+    {
+      "rank": 31,
+      "title": "Cocoon",
+      "metascore": 90,
+      "file": "cocoon.png",
+      "added": true
+    },
+    {
+      "rank": 33,
+      "title": "Trails in the Sky 2nd Chapter",
+      "metascore": 90,
+      "file": "trails-in-the-sky-2nd-chapter.png",
+      "added": true
+    },
+    {
+      "rank": 34,
+      "title": "The Last of Us Part II Remastered",
+      "metascore": 90,
+      "file": "the-last-of-us-part-ii-remastered.png",
+      "added": true
+    },
+    {
+      "rank": 35,
+      "title": "The Talos Principle 2",
+      "metascore": 90,
+      "file": "the-talos-principle-2.png",
+      "added": true
+    },
+    {
+      "rank": 36,
+      "title": "Tony Hawk's Pro Skater 1 + 2",
+      "metascore": 90,
+      "file": "tony-hawk-s-pro-skater-1-2.png",
+      "added": false
+    },
+    {
+      "rank": 37,
+      "title": "Tekken 8",
+      "metascore": 90,
+      "file": "tekken-8.png",
+      "added": true
+    },
+    {
+      "rank": 38,
+      "title": "Final Fantasy XIV: Endwalker",
+      "metascore": 90,
+      "file": "final-fantasy-xiv-endwalker.png",
+      "added": true
+    },
+    {
+      "rank": 38,
+      "title": "Moss: Book II",
+      "metascore": 90,
+      "file": "moss-book-ii.png",
+      "added": true
+    },
+    {
+      "rank": 40,
+      "title": "Sektori",
+      "metascore": 89,
+      "file": "sektori.png",
+      "added": true
+    },
+    {
+      "rank": 41,
+      "title": "Dead Space",
+      "metascore": 89,
+      "file": "dead-space.png",
+      "added": false
+    },
+    {
+      "rank": 42,
+      "title": "Final Fantasy VII Remake Intergrade",
+      "metascore": 89,
+      "file": "final-fantasy-vii-remake-intergrade.png",
+      "added": true
+    },
+    {
+      "rank": 43,
+      "title": "Resident Evil Requiem",
+      "metascore": 89,
+      "file": "resident-evil-requiem.png",
+      "added": true
+    },
+    {
+      "rank": 44,
+      "title": "Queen's Domain",
+      "metascore": 89,
+      "file": "queen-s-domain.png",
+      "added": true
+    },
+    {
+      "rank": 45,
+      "title": "Death Stranding 2: On The Beach",
+      "metascore": 89,
+      "file": "death-stranding-2-on-the-beach.png",
+      "added": true
+    },
+    {
+      "rank": 46,
+      "title": "Like a Dragon: Infinite Wealth",
+      "metascore": 89,
+      "file": "like-a-dragon-infinite-wealth.png",
+      "added": true
+    },
+    {
+      "rank": 47,
+      "title": "Dispatch",
+      "metascore": 89,
+      "file": "dispatch.png",
+      "added": true
+    },
+    {
+      "rank": 48,
+      "title": "Red Matter 2",
+      "metascore": 89,
+      "file": "red-matter-2.png",
+      "added": true
+    },
+    {
+      "rank": 49,
+      "title": "Alan Wake II",
+      "metascore": 89,
+      "file": "alan-wake-ii.png",
+      "added": true
+    },
+    {
+      "rank": 50,
+      "title": "Castlevania Dominus Collection",
+      "metascore": 89,
+      "file": "castlevania-dominus-collection.png",
+      "added": true
+    },
+    {
+      "rank": 51,
+      "title": "The Stanley Parable: Ultra Deluxe",
+      "metascore": 89,
+      "file": "the-stanley-parable-ultra-deluxe.png",
+      "added": false
+    },
+    {
+      "rank": 52,
+      "title": "Disco Elysium: The Final Cut",
+      "metascore": 89,
+      "file": "disco-elysium-the-final-cut.png",
+      "added": true
+    },
+    {
+      "rank": 52,
+      "title": "BALL x PIT",
+      "metascore": 89,
+      "file": "ball-x-pit.png",
+      "added": true
+    },
+    {
+      "rank": 54,
+      "title": "Devil May Cry 5: Special Edition",
+      "metascore": 89,
+      "file": "devil-may-cry-5-special-edition.png",
+      "added": true
+    },
+    {
+      "rank": 55,
+      "title": "The Last of Us Part I",
+      "metascore": 89,
+      "file": "the-last-of-us-part-i.png",
+      "added": true
+    },
+    {
+      "rank": 56,
+      "title": "Monster Hunter Rise: Sunbreak",
+      "metascore": 88,
+      "file": "monster-hunter-rise-sunbreak.png",
+      "added": true
+    },
+    {
+      "rank": 57,
+      "title": "Monster Hunter Wilds",
+      "metascore": 88,
+      "file": "monster-hunter-wilds.png",
+      "added": true
+    },
+    {
+      "rank": 58,
+      "title": "It Takes Two",
+      "metascore": 88,
+      "file": "it-takes-two.png",
+      "added": false
+    },
+    {
+      "rank": 59,
+      "title": "Ratchet & Clank: Rift Apart",
+      "metascore": 88,
+      "file": "ratchet-clank-rift-apart.png",
+      "added": true
+    },
+    {
+      "rank": 60,
+      "title": "Animal Well",
+      "metascore": 88,
+      "file": "animal-well.png",
+      "added": true
+    },
+    {
+      "rank": 61,
+      "title": "FINAL FANTASY TACTICS - The Ivalice Chronicles",
+      "metascore": 88,
+      "file": "final-fantasy-tactics-the-ivalice-chronicles.png",
+      "added": true
+    },
+    {
+      "rank": 62,
+      "title": "Horizon Forbidden West",
+      "metascore": 88,
+      "file": "horizon-forbidden-west.png",
+      "added": false
+    },
+    {
+      "rank": 63,
+      "title": "Star Wars: Galactic Racer",
+      "metascore": 88,
+      "file": "star-wars-galactic-racer.png",
+      "added": false
+    },
+    {
+      "rank": 64,
+      "title": "Deathloop",
+      "metascore": 88,
+      "file": "deathloop.png",
+      "added": true
+    },
+    {
+      "rank": 65,
+      "title": "Sword of the Sea",
+      "metascore": 88,
+      "file": "sword-of-the-sea.png",
+      "added": true
+    },
+    {
+      "rank": 66,
+      "title": "God of War: Ragnarok - Valhalla",
+      "metascore": 88,
+      "file": "god-of-war-ragnarok-valhalla.png",
+      "added": true
+    },
+    {
+      "rank": 67,
+      "title": "Denshattack!",
+      "metascore": 88,
+      "file": "denshattack.png",
+      "added": true
+    },
+    {
+      "rank": 68,
+      "title": "Resident Evil 4: Separate Ways",
+      "metascore": 88,
+      "file": "resident-evil-4-separate-ways.png",
+      "added": true
+    },
+    {
+      "rank": 69,
+      "title": "Indiana Jones and the Great Circle",
+      "metascore": 88,
+      "file": "indiana-jones-and-the-great-circle.png",
+      "added": false
+    },
+    {
+      "rank": 70,
+      "title": "Hi-Fi Rush",
+      "metascore": 88,
+      "file": "hi-fi-rush.png",
+      "added": true
+    },
+    {
+      "rank": 71,
+      "title": "Kingdom Come: Deliverance II",
+      "metascore": 88,
+      "file": "kingdom-come-deliverance-ii.png",
+      "added": false
+    },
+    {
+      "rank": 72,
+      "title": "Mortal Kombat 11 Ultimate",
+      "metascore": 88,
+      "file": "mortal-kombat-11-ultimate.png",
+      "added": true
+    },
+    {
+      "rank": 73,
+      "title": "Trails in the Sky 1st Chapter",
+      "metascore": 87,
+      "file": "trails-in-the-sky-1st-chapter.png",
+      "added": true
+    },
+    {
+      "rank": 74,
+      "title": "Persona 3 Reload",
+      "metascore": 87,
+      "file": "persona-3-reload.png",
+      "added": true
+    },
+    {
+      "rank": 75,
+      "title": "Ghost of Tsushima: Director's Cut",
+      "metascore": 87,
+      "file": "ghost-of-tsushima-director-s-cut.png",
+      "added": true
+    },
+    {
+      "rank": 76,
+      "title": "The Nioh Collection",
+      "metascore": 87,
+      "file": "the-nioh-collection.png",
+      "added": true
+    },
+    {
+      "rank": 77,
+      "title": "Guilty Gear -Strive-",
+      "metascore": 87,
+      "file": "guilty-gear-strive.png",
+      "added": true
+    },
+    {
+      "rank": 78,
+      "title": "Shin Megami Tensei V: Vengeance",
+      "metascore": 87,
+      "file": "shin-megami-tensei-v-vengeance.png",
+      "added": true
+    },
+    {
+      "rank": 79,
+      "title": "Shinobi: Art of Vengeance",
+      "metascore": 87,
+      "file": "shinobi-art-of-vengeance.png",
+      "added": true
+    },
+    {
+      "rank": 80,
+      "title": "Final Fantasy XVI",
+      "metascore": 87,
+      "file": "final-fantasy-xvi.png",
+      "added": true
+    },
+    {
+      "rank": 81,
+      "title": "Uncharted: Legacy of Thieves Collection",
+      "metascore": 87,
+      "file": "uncharted-legacy-of-thieves-collection.png",
+      "added": true
+    },
+    {
+      "rank": 82,
+      "title": "Gran Turismo 7",
+      "metascore": 87,
+      "file": "gran-turismo-7.png",
+      "added": true
+    },
+    {
+      "rank": 83,
+      "title": "Sea of Stars",
+      "metascore": 87,
+      "file": "sea-of-stars.png",
+      "added": true
+    },
+    {
+      "rank": 84,
+      "title": "007 First Light",
+      "metascore": 87,
+      "file": "007-first-light.png",
+      "added": false
+    },
+    {
+      "rank": 85,
+      "title": "Spin Rhythm XD",
+      "metascore": 87,
+      "file": "spin-rhythm-xd.png",
+      "added": true
+    },
+    {
+      "rank": 86,
+      "title": "Monster Hunter Rise",
+      "metascore": 87,
+      "file": "monster-hunter-rise.png",
+      "added": true
+    },
+    {
+      "rank": 87,
+      "title": "Destiny 2: The Witch Queen",
+      "metascore": 87,
+      "file": "destiny-2-the-witch-queen.png",
+      "added": true
+    },
+    {
+      "rank": 88,
+      "title": "SAROS",
+      "metascore": 87,
+      "file": "saros.png",
+      "added": true
+    },
+    {
+      "rank": 89,
+      "title": "Inscryption",
+      "metascore": 87,
+      "file": "inscryption.png",
+      "added": true
+    },
+    {
+      "rank": 90,
+      "title": "Rez Infinite",
+      "metascore": 87,
+      "file": "rez-infinite.png",
+      "added": true
+    },
+    {
+      "rank": 91,
+      "title": "Absolum",
+      "metascore": 87,
+      "file": "absolum.png",
+      "added": true
+    },
+    {
+      "rank": 92,
+      "title": "Cyberpunk 2077: Phantom Liberty",
+      "metascore": 87,
+      "file": "cyberpunk-2077-phantom-liberty.png",
+      "added": true
+    },
+    {
+      "rank": 92,
+      "title": "The Making of Karateka",
+      "metascore": 87,
+      "file": "the-making-of-karateka.png",
+      "added": true
+    },
+    {
+      "rank": 92,
+      "title": "Chicory: A Colorful Tale",
+      "metascore": 87,
+      "file": "chicory-a-colorful-tale.png",
+      "added": true
+    },
+    {
+      "rank": 95,
+      "title": "Tales of Arise",
+      "metascore": 87,
+      "file": "tales-of-arise.png",
+      "added": true
+    },
+    {
+      "rank": 96,
+      "title": "Lumines Arise",
+      "metascore": 87,
+      "file": "lumines-arise.png",
+      "added": true
+    },
+    {
+      "rank": 97,
+      "title": "Ace Combat 8: Wings of Theve",
+      "metascore": 87,
+      "file": "ace-combat-8-wings-of-theve.png",
+      "added": true
+    },
+    {
+      "rank": 97,
+      "title": "The Binding of Isaac: Repentance + Online",
+      "metascore": 87,
+      "file": "the-binding-of-isaac-repentance-online.png",
+      "added": true
+    },
+    {
+      "rank": 99,
+      "title": "Diablo IV",
+      "metascore": 86,
+      "file": "diablo-iv.png",
+      "added": false
+    },
+    {
+      "rank": 100,
+      "title": "Tunic",
+      "metascore": 86,
+      "file": "tunic.png",
+      "added": true
+    }
+  ]
+}

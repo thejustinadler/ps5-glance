@@ -1,0 +1,11 @@
+# Banner assets
+
+This pack contains 189 original project illustrations: 85 previously drawn pixel-art banners, a clean-room Grand Theft Auto VI design, 24 additional titles picked from the public [PlayStation Store November 2026 downloads](https://blog.playstation.com/2026/12/07/playstation-store-november-2026s-top-downloads/) charts, and 79 from the [Metacritic PS5 all-time critic chart](https://www.metacritic.com/browse/game/ps5/all/all-time/metascore/). All 100 entries from the [December 9, 2026 chart snapshot](docs/metacritic-ps5-top-100.json) are covered. Separately ranked editions and expansions have their own illustrations. Titles in the pack are alphabetized. No library exports, product IDs, account data, publisher logos, box art, gameplay captures, downloaded art, or font files are included.
+
+The Grand Theft Auto VI scene was redrawn for this release. Its lettering and geometric skyline are original; no publisher wordmark or promo asset is included. The other illustrations are also project-drawn from shapes with game names in plain text. Game names and marks belong to their respective owners. This is an independent fan project, not affiliated with or endorsed by Sony, PlayStation, Glance, or the named publishers.
+
+The bundled PNGs are RGB, still, and exactly 192 x 32. All were re-encoded from their pixel data with no PNG metadata. The archive contains the PNGs, their public title/alias manifest, the asset notes, and the license. The aliases help match regional punctuation and spelling.
+
+To regenerate the 25 newer drawings, copy the render-banners.py script to a **separate empty directory** and run it there with Pillow installed. It outputs the generated subset only; don't run it from the full pack's root or it'll replace the full manifest with that subset. The remaining finished illustrations are included as PNG files.
+
+The Top 100 additions were drawn with the project's own pixel-shape renderer. To regenerate just those additions, install Pillow 12 and run `python render-metacritic.py /path/to/new-directory` from a checkout. No remote image inputs or publisher marks are used. The listed ranks and scores are a point-in-time snapshot; no Metacritic artwork or review text is included.

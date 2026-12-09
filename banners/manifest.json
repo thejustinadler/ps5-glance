@@ -1,0 +1,875 @@
+{
+  "games": [
+    {
+      "title": "007 First Light",
+      "file": "007-first-light.png"
+    },
+    {
+      "title": "Absolum",
+      "file": "absolum.png"
+    },
+    {
+      "title": "Ace Combat 8: Wings of Theve",
+      "file": "ace-combat-8-wings-of-theve.png"
+    },
+    {
+      "title": "Alan Wake II",
+      "file": "alan-wake-ii.png"
+    },
+    {
+      "title": "Alone in the Dark",
+      "file": "alone-in-the-dark.png"
+    },
+    {
+      "title": "Among Us",
+      "file": "among-us.png"
+    },
+    {
+      "title": "Animal Well",
+      "file": "animal-well.png"
+    },
+    {
+      "title": "Apex Legends",
+      "file": "apex-legends.png"
+    },
+    {
+      "title": "Armored Core VI: Fires of Rubicon",
+      "file": "armored-core-vi-fires-of-rubicon.png"
+    },
+    {
+      "title": "Assassin's Creed Valhalla",
+      "file": "assassin-s-creed-valhalla.png"
+    },
+    {
+      "title": "Astro Bot",
+      "file": "astro-bot.png"
+    },
+    {
+      "title": "Balatro",
+      "file": "balatro.png"
+    },
+    {
+      "title": "Baldur's Gate 3",
+      "file": "baldur-s-gate-3.png",
+      "aliases": [
+        "Baldur’s Gate III"
+      ]
+    },
+    {
+      "title": "BALL x PIT",
+      "file": "ball-x-pit.png"
+    },
+    {
+      "title": "Battlefield 2042",
+      "file": "battlefield-2042.png"
+    },
+    {
+      "title": "Battlefield 6",
+      "file": "battlefield-6.png"
+    },
+    {
+      "title": "BeamNG.drive",
+      "file": "beamng-drive.png"
+    },
+    {
+      "title": "Big Walk",
+      "file": "big-walk.png"
+    },
+    {
+      "title": "Black Myth: Wukong",
+      "file": "black-myth-wukong.png"
+    },
+    {
+      "title": "Bomb Rush Cyberfunk",
+      "file": "bomb-rush-cyberfunk.png"
+    },
+    {
+      "title": "Borderlands 3",
+      "file": "borderlands-3.png"
+    },
+    {
+      "title": "Call of Duty",
+      "file": "call-of-duty.png"
+    },
+    {
+      "title": "Call of Duty: Black Ops II",
+      "file": "call-of-duty-black-ops-ii.png",
+      "aliases": [
+        "Black Ops II",
+        "Call of Duty Black Ops 2"
+      ]
+    },
+    {
+      "title": "Call of Duty: Modern Warfare 4",
+      "file": "call-of-duty-modern-warfare-4.png",
+      "aliases": [
+        "call of duty modern warfare iv",
+        "Modern Warfare 4",
+        "modern warfare iv"
+      ]
+    },
+    {
+      "title": "Call of Duty: Warzone",
+      "file": "call-of-duty-warzone.png",
+      "aliases": [
+        "Call of Duty®: Warzone™",
+        "Warzone"
+      ]
+    },
+    {
+      "title": "Castlevania Dominus Collection",
+      "file": "castlevania-dominus-collection.png"
+    },
+    {
+      "title": "Chicory: A Colorful Tale",
+      "file": "chicory-a-colorful-tale.png"
+    },
+    {
+      "title": "Citizen Sleeper 2: Starward Vector",
+      "file": "citizen-sleeper-2-starward-vector.png",
+      "aliases": [
+        "Citizen Sleeper 2"
+      ]
+    },
+    {
+      "title": "Clair Obscur: Expedition 33",
+      "file": "clair-obscur-expedition-33.png"
+    },
+    {
+      "title": "Cocoon",
+      "file": "cocoon.png"
+    },
+    {
+      "title": "College Football 27",
+      "file": "college-football-27.png",
+      "aliases": [
+        "EA Sports College Football 27",
+        "EA SPORTS™ College Football 27"
+      ]
+    },
+    {
+      "title": "Cyberpunk 2077",
+      "file": "cyberpunk-2077.png"
+    },
+    {
+      "title": "Cyberpunk 2077: Phantom Liberty",
+      "file": "cyberpunk-2077-phantom-liberty.png",
+      "aliases": [
+        "Cyberpunk Phantom Liberty"
+      ]
+    },
+    {
+      "title": "DAVE THE DIVER",
+      "file": "dave-the-diver.png"
+    },
+    {
+      "title": "Dead Space",
+      "file": "dead-space.png"
+    },
+    {
+      "title": "Deathloop",
+      "file": "deathloop.png"
+    },
+    {
+      "title": "Death Stranding 2: On The Beach",
+      "file": "death-stranding-2-on-the-beach.png",
+      "aliases": [
+        "Death Stranding 2"
+      ]
+    },
+    {
+      "title": "Deathverse: Let It Die",
+      "file": "deathverse-let-it-die.png"
+    },
+    {
+      "title": "Demon's Souls",
+      "file": "demon-s-souls.png"
+    },
+    {
+      "title": "Denshattack!",
+      "file": "denshattack.png"
+    },
+    {
+      "title": "Destiny 2",
+      "file": "destiny-2.png"
+    },
+    {
+      "title": "Destiny 2: The Final Shape",
+      "file": "destiny-2-the-final-shape.png"
+    },
+    {
+      "title": "Destiny 2: The Witch Queen",
+      "file": "destiny-2-the-witch-queen.png"
+    },
+    {
+      "title": "Devil May Cry 5: Special Edition",
+      "file": "devil-may-cry-5-special-edition.png"
+    },
+    {
+      "title": "Diablo IV",
+      "file": "diablo-iv.png"
+    },
+    {
+      "title": "Directive 8020",
+      "file": "directive-8020.png"
+    },
+    {
+      "title": "Disco Elysium: The Final Cut",
+      "file": "disco-elysium-the-final-cut.png",
+      "aliases": [
+        "Disco Elysium"
+      ]
+    },
+    {
+      "title": "Dispatch",
+      "file": "dispatch.png"
+    },
+    {
+      "title": "DOOM: The Dark Ages - Revelations",
+      "file": "doom-the-dark-ages-revelations.png"
+    },
+    {
+      "title": "Dragon Age: The Veilguard",
+      "file": "dragon-age-the-veilguard.png"
+    },
+    {
+      "title": "Dragon's Dogma 2",
+      "file": "dragon-s-dogma-2.png"
+    },
+    {
+      "title": "EA Sports College Football 25",
+      "file": "ea-sports-college-football-25.png"
+    },
+    {
+      "title": "EA Sports FC 25",
+      "file": "ea-sports-fc-25.png"
+    },
+    {
+      "title": "EA Sports FC 27",
+      "file": "ea-sports-fc-27.png",
+      "aliases": [
+        "EA SPORTS FC™ 27",
+        "FC 27"
+      ]
+    },
+    {
+      "title": "EA Sports UFC 6",
+      "file": "ea-sports-ufc-6.png",
+      "aliases": [
+        "UFC 6"
+      ]
+    },
+    {
+      "title": "Elden Ring",
+      "file": "elden-ring.png"
+    },
+    {
+      "title": "Elden Ring: Shadow of the Erdtree",
+      "file": "elden-ring-shadow-of-the-erdtree.png"
+    },
+    {
+      "title": "Fall Guys",
+      "file": "fall-guys.png"
+    },
+    {
+      "title": "FIFA 22",
+      "file": "fifa-22.png"
+    },
+    {
+      "title": "FINAL FANTASY TACTICS - The Ivalice Chronicles",
+      "file": "final-fantasy-tactics-the-ivalice-chronicles.png"
+    },
+    {
+      "title": "Final Fantasy VII Rebirth",
+      "file": "final-fantasy-vii-rebirth.png"
+    },
+    {
+      "title": "Final Fantasy VII Remake Intergrade",
+      "file": "final-fantasy-vii-remake-intergrade.png",
+      "aliases": [
+        "Final Fantasy 7 Remake Intergrade"
+      ]
+    },
+    {
+      "title": "Final Fantasy XIV: Endwalker",
+      "file": "final-fantasy-xiv-endwalker.png",
+      "aliases": [
+        "FFXIV Endwalker"
+      ]
+    },
+    {
+      "title": "Final Fantasy XVI",
+      "file": "final-fantasy-xvi.png",
+      "aliases": [
+        "Final Fantasy 16",
+        "FF16"
+      ]
+    },
+    {
+      "title": "Football Manager 27 Console",
+      "file": "football-manager-27-console.png",
+      "aliases": [
+        "FM27 Console",
+        "Football Manager 27"
+      ]
+    },
+    {
+      "title": "Fortnite",
+      "file": "fortnite.png"
+    },
+    {
+      "title": "Forza Horizon 5",
+      "file": "forza-horizon-5.png"
+    },
+    {
+      "title": "Ghost of Tsushima: Director's Cut",
+      "file": "ghost-of-tsushima-director-s-cut.png",
+      "aliases": [
+        "Ghost of Tsushima"
+      ]
+    },
+    {
+      "title": "Ghost of Yōtei",
+      "file": "ghost-of-yotei.png",
+      "aliases": [
+        "ghost of yotei"
+      ]
+    },
+    {
+      "title": "God of War Ragnarök",
+      "file": "god-of-war-ragnarok.png",
+      "aliases": [
+        "god of war ragnarok"
+      ]
+    },
+    {
+      "title": "God of War: Ragnarok - Valhalla",
+      "file": "god-of-war-ragnarok-valhalla.png"
+    },
+    {
+      "title": "Godzilla: Destroy All Monsters Melee Remastered",
+      "file": "godzilla-destroy-all-monsters-melee-remastered.png"
+    },
+    {
+      "title": "Grand Theft Auto V",
+      "file": "grand-theft-auto-v.png",
+      "aliases": [
+        "Grand Theft Auto 5",
+        "GTA V"
+      ]
+    },
+    {
+      "title": "Grand Theft Auto VI",
+      "file": "grand-theft-auto-vi.png",
+      "aliases": [
+        "Grand Theft Auto 6",
+        "GTA 6",
+        "GTA VI"
+      ]
+    },
+    {
+      "title": "Gran Turismo 7",
+      "file": "gran-turismo-7.png"
+    },
+    {
+      "title": "Guilty Gear -Strive-",
+      "file": "guilty-gear-strive.png"
+    },
+    {
+      "title": "Hades",
+      "file": "hades.png"
+    },
+    {
+      "title": "Hades II",
+      "file": "hades-ii.png"
+    },
+    {
+      "title": "Harry Potter: Quidditch Champions",
+      "file": "harry-potter-quidditch-champions.png"
+    },
+    {
+      "title": "Heavenly Bodies",
+      "file": "heavenly-bodies.png"
+    },
+    {
+      "title": "Helldivers 2",
+      "file": "helldivers-2.png"
+    },
+    {
+      "title": "Hi-Fi Rush",
+      "file": "hi-fi-rush.png"
+    },
+    {
+      "title": "High on Life",
+      "file": "high-on-life.png"
+    },
+    {
+      "title": "HITMAN 3",
+      "file": "hitman-3.png"
+    },
+    {
+      "title": "Hogwarts Legacy",
+      "file": "hogwarts-legacy.png"
+    },
+    {
+      "title": "Hollow Knight: Silksong",
+      "file": "hollow-knight-silksong.png"
+    },
+    {
+      "title": "Horizon Forbidden West",
+      "file": "horizon-forbidden-west.png"
+    },
+    {
+      "title": "Immortals of Aveum",
+      "file": "immortals-of-aveum.png"
+    },
+    {
+      "title": "Indiana Jones and The Great Circle",
+      "file": "indiana-jones-and-the-great-circle.png"
+    },
+    {
+      "title": "Inscryption",
+      "file": "inscryption.png"
+    },
+    {
+      "title": "It Takes Two",
+      "file": "it-takes-two.png"
+    },
+    {
+      "title": "Kingdom Come: Deliverance",
+      "file": "kingdom-come-deliverance.png"
+    },
+    {
+      "title": "Kingdom Come: Deliverance II",
+      "file": "kingdom-come-deliverance-ii.png"
+    },
+    {
+      "title": "Lies of P",
+      "file": "lies-of-p.png"
+    },
+    {
+      "title": "Like a Dragon: Infinite Wealth",
+      "file": "like-a-dragon-infinite-wealth.png"
+    },
+    {
+      "title": "Lords of the Fallen",
+      "file": "lords-of-the-fallen.png"
+    },
+    {
+      "title": "Lumines Arise",
+      "file": "lumines-arise.png"
+    },
+    {
+      "title": "Madden NFL 27",
+      "file": "madden-nfl-27.png"
+    },
+    {
+      "title": "Marvel Rivals",
+      "file": "marvel-rivals.png"
+    },
+    {
+      "title": "Marvel's Guardians of the Galaxy",
+      "file": "marvel-s-guardians-of-the-galaxy.png"
+    },
+    {
+      "title": "Marvel's Spider-Man 2",
+      "file": "marvel-s-spider-man-2.png"
+    },
+    {
+      "title": "Marvel's Spider-Man: Miles Morales",
+      "file": "marvel-s-spider-man-miles-morales.png"
+    },
+    {
+      "title": "Marvel's Wolverine",
+      "file": "marvel-s-wolverine.png",
+      "aliases": [
+        "Wolverine"
+      ]
+    },
+    {
+      "title": "Metaphor: ReFantazio",
+      "file": "metaphor-refantazio.png"
+    },
+    {
+      "title": "Mina the Hollower",
+      "file": "mina-the-hollower.png"
+    },
+    {
+      "title": "Minecraft",
+      "file": "minecraft.png"
+    },
+    {
+      "title": "MLB The Show 24",
+      "file": "mlb-the-show-24.png"
+    },
+    {
+      "title": "MLB The Show 26",
+      "file": "mlb-the-show-26.png"
+    },
+    {
+      "title": "Monster Hunter Rise",
+      "file": "monster-hunter-rise.png"
+    },
+    {
+      "title": "Monster Hunter Rise: Sunbreak",
+      "file": "monster-hunter-rise-sunbreak.png"
+    },
+    {
+      "title": "Monster Hunter Wilds",
+      "file": "monster-hunter-wilds.png"
+    },
+    {
+      "title": "Mortal Kombat 11 Ultimate",
+      "file": "mortal-kombat-11-ultimate.png"
+    },
+    {
+      "title": "Moss: Book II",
+      "file": "moss-book-ii.png"
+    },
+    {
+      "title": "MultiVersus",
+      "file": "multiversus.png"
+    },
+    {
+      "title": "My First Gran Turismo",
+      "file": "my-first-gran-turismo.png"
+    },
+    {
+      "title": "NBA 2K22",
+      "file": "nba-2k22.png"
+    },
+    {
+      "title": "NBA 2K23",
+      "file": "nba-2k23.png"
+    },
+    {
+      "title": "NBA 2K25",
+      "file": "nba-2k25.png"
+    },
+    {
+      "title": "NBA 2K27",
+      "file": "nba-2k27.png"
+    },
+    {
+      "title": "Need for Speed Unbound",
+      "file": "need-for-speed-unbound.png"
+    },
+    {
+      "title": "NHL 22",
+      "file": "nhl-22.png"
+    },
+    {
+      "title": "NHL 23",
+      "file": "nhl-23.png"
+    },
+    {
+      "title": "NHL 27",
+      "file": "nhl-27.png",
+      "aliases": [
+        "EA Sports NHL 27",
+        "EA SPORTS™ NHL 27"
+      ]
+    },
+    {
+      "title": "Nioh 2 Remastered",
+      "file": "nioh-2-remastered.png"
+    },
+    {
+      "title": "Overwatch",
+      "file": "overwatch.png"
+    },
+    {
+      "title": "PEAK",
+      "file": "peak.png"
+    },
+    {
+      "title": "Persona 3 Reload",
+      "file": "persona-3-reload.png",
+      "aliases": [
+        "P3R"
+      ]
+    },
+    {
+      "title": "Persona 5 Royal",
+      "file": "persona-5-royal.png",
+      "aliases": [
+        "P5R"
+      ]
+    },
+    {
+      "title": "PGA TOUR 2K23",
+      "file": "pga-tour-2k23.png"
+    },
+    {
+      "title": "PGA TOUR 2K25",
+      "file": "pga-tour-2k25.png"
+    },
+    {
+      "title": "Phantom Blade Zero",
+      "file": "phantom-blade-zero.png"
+    },
+    {
+      "title": "Queen's Domain",
+      "file": "queen-s-domain.png"
+    },
+    {
+      "title": "Ratchet & Clank: Rift Apart",
+      "file": "ratchet-clank-rift-apart.png",
+      "aliases": [
+        "Ratchet and Clank Rift Apart"
+      ]
+    },
+    {
+      "title": "Ready or Not",
+      "file": "ready-or-not.png"
+    },
+    {
+      "title": "Red Matter 2",
+      "file": "red-matter-2.png"
+    },
+    {
+      "title": "Resident Evil 4",
+      "file": "resident-evil-4.png",
+      "aliases": [
+        "Resident Evil 4 Remake"
+      ]
+    },
+    {
+      "title": "Resident Evil 4: Separate Ways",
+      "file": "resident-evil-4-separate-ways.png",
+      "aliases": [
+        "RE4 Separate Ways"
+      ]
+    },
+    {
+      "title": "Resident Evil Requiem",
+      "file": "resident-evil-requiem.png",
+      "aliases": [
+        "Resident Evil 9",
+        "RE Requiem"
+      ]
+    },
+    {
+      "title": "Rez Infinite",
+      "file": "rez-infinite.png"
+    },
+    {
+      "title": "Roblox",
+      "file": "roblox.png"
+    },
+    {
+      "title": "Robocop: Rogue City",
+      "file": "robocop-rogue-city.png"
+    },
+    {
+      "title": "Rocket League",
+      "file": "rocket-league.png"
+    },
+    {
+      "title": "Rogue Legacy 2",
+      "file": "rogue-legacy-2.png"
+    },
+    {
+      "title": "Rollerdrome",
+      "file": "rollerdrome.png"
+    },
+    {
+      "title": "RV There Yet?",
+      "file": "rv-there-yet.png"
+    },
+    {
+      "title": "SAROS",
+      "file": "saros.png"
+    },
+    {
+      "title": "Sea of Stars",
+      "file": "sea-of-stars.png"
+    },
+    {
+      "title": "Sektori",
+      "file": "sektori.png"
+    },
+    {
+      "title": "Shin Megami Tensei V: Vengeance",
+      "file": "shin-megami-tensei-v-vengeance.png",
+      "aliases": [
+        "SMT V Vengeance"
+      ]
+    },
+    {
+      "title": "Shinobi: Art of Vengeance",
+      "file": "shinobi-art-of-vengeance.png"
+    },
+    {
+      "title": "Shrek",
+      "file": "shrek.png"
+    },
+    {
+      "title": "Sifu",
+      "file": "sifu.png"
+    },
+    {
+      "title": "Silent Hill f",
+      "file": "silent-hill-f.png"
+    },
+    {
+      "title": "skate.",
+      "file": "skate.png"
+    },
+    {
+      "title": "Skull and Bones",
+      "file": "skull-and-bones.png"
+    },
+    {
+      "title": "Slay The Princess - The Pristine Cut",
+      "file": "slay-the-princess-the-pristine-cut.png"
+    },
+    {
+      "title": "Sniper Elite: Resistance",
+      "file": "sniper-elite-resistance.png"
+    },
+    {
+      "title": "Spin Rhythm XD",
+      "file": "spin-rhythm-xd.png"
+    },
+    {
+      "title": "Split Fiction",
+      "file": "split-fiction.png"
+    },
+    {
+      "title": "Star Wars: Galactic Racer",
+      "file": "star-wars-galactic-racer.png"
+    },
+    {
+      "title": "Star Wars Jedi: Survivor",
+      "file": "star-wars-jedi-survivor.png"
+    },
+    {
+      "title": "Star Wars Outlaws",
+      "file": "star-wars-outlaws.png"
+    },
+    {
+      "title": "Stellar Blade",
+      "file": "stellar-blade.png"
+    },
+    {
+      "title": "Street Fighter 6",
+      "file": "street-fighter-6.png"
+    },
+    {
+      "title": "Sword of the Sea",
+      "file": "sword-of-the-sea.png"
+    },
+    {
+      "title": "Tales of Arise",
+      "file": "tales-of-arise.png"
+    },
+    {
+      "title": "Tekken 8",
+      "file": "tekken-8.png"
+    },
+    {
+      "title": "Tetris Effect: Connected",
+      "file": "tetris-effect-connected.png"
+    },
+    {
+      "title": "The Binding of Isaac: Repentance + Online",
+      "file": "the-binding-of-isaac-repentance-online.png"
+    },
+    {
+      "title": "The Blood of Dawnwalker",
+      "file": "the-blood-of-dawnwalker.png"
+    },
+    {
+      "title": "The Last of Us Part I",
+      "file": "the-last-of-us-part-i.png",
+      "aliases": [
+        "The Last of Us Part 1"
+      ]
+    },
+    {
+      "title": "The Last of Us Part II Remastered",
+      "file": "the-last-of-us-part-ii-remastered.png",
+      "aliases": [
+        "The Last of Us Part 2 Remastered"
+      ]
+    },
+    {
+      "title": "The Making of Karateka",
+      "file": "the-making-of-karateka.png"
+    },
+    {
+      "title": "The Nioh Collection",
+      "file": "the-nioh-collection.png",
+      "aliases": [
+        "Nioh Collection"
+      ]
+    },
+    {
+      "title": "The Stanley Parable: Ultra Deluxe",
+      "file": "the-stanley-parable-ultra-deluxe.png"
+    },
+    {
+      "title": "The Talos Principle 2",
+      "file": "the-talos-principle-2.png"
+    },
+    {
+      "title": "The Witcher 3: Wild Hunt - Complete Edition",
+      "file": "the-witcher-3-wild-hunt-complete-edition.png",
+      "aliases": [
+        "The Witcher 3 Complete Edition"
+      ]
+    },
+    {
+      "title": "The Witcher 3: Wild Hunt — Remastered",
+      "file": "the-witcher-3-wild-hunt-remastered.png"
+    },
+    {
+      "title": "Tony Hawk's Pro Skater 1 + 2",
+      "file": "tony-hawk-s-pro-skater-1-2.png"
+    },
+    {
+      "title": "Tony Hawk's Pro Skater 3 + 4",
+      "file": "tony-hawk-s-pro-skater-3-4.png"
+    },
+    {
+      "title": "Totally Accurate Battle Simulator",
+      "file": "totally-accurate-battle-simulator.png"
+    },
+    {
+      "title": "Trackmania",
+      "file": "trackmania.png"
+    },
+    {
+      "title": "Trails in the Sky 1st Chapter",
+      "file": "trails-in-the-sky-1st-chapter.png"
+    },
+    {
+      "title": "Trails in the Sky 2nd Chapter",
+      "file": "trails-in-the-sky-2nd-chapter.png"
+    },
+    {
+      "title": "Tunic",
+      "file": "tunic.png"
+    },
+    {
+      "title": "Uncharted: Legacy of Thieves Collection",
+      "file": "uncharted-legacy-of-thieves-collection.png",
+      "aliases": [
+        "Uncharted Legacy of Thieves"
+      ]
+    },
+    {
+      "title": "Where Winds Meet",
+      "file": "where-winds-meet.png"
+    },
+    {
+      "title": "WWE 2K24",
+      "file": "wwe-2k24.png"
+    },
+    {
+      "title": "Yakuza: Like A Dragon",
+      "file": "yakuza-like-a-dragon.png"
+    }
+  ]
+}

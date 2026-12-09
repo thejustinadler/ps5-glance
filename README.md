@@ -13,9 +13,9 @@ A small, self-hosted service that turns your current PS5 game into a **192 × 32
 <img src="banners/marvel-s-spider-man-2.png" alt="Marvel's Spider-Man 2 banner" width="192" height="32">
 </p>
 
-*Six 192 × 32 banners from the downloadable pack, shown at their original size.*
+*Six of the redesigned 192 × 32 banners, shown at their original size. These are the same images included in the download.*
 
-**189 included banners** · [Download the banner pack](banner-pack.zip) · [Asset credits and provenance](ASSETS.md) · [Metacritic PS5 Top 100 snapshot](docs/metacritic-ps5-top-100.json)
+**189 cinematic banners** · [Download the banner pack](banner-pack.zip) · [Asset credits and provenance](ASSETS.md) · [Metacritic PS5 Top 100 snapshot](docs/metacritic-ps5-top-100.json)
 
 ## 1. Run the Docker demo
 
@@ -29,7 +29,7 @@ docker compose up -d --build
 docker compose ps
 ```
 
-Open [the demo PNG](http://127.0.0.1:8080/now-playing.png) on the Docker host. It shows a bundled GTA VI illustration and does not require an account. If port 8080 is busy, change `HOST_PORT` in `.env`, run `docker compose up -d`, and open the new port.
+Open [the demo PNG](http://127.0.0.1:8080/now-playing.png) on the Docker host. It shows the bundled cinematic GTA VI illustration and does not require an account. If port 8080 is busy, change `HOST_PORT` in `.env`, run `docker compose up -d`, and open the new port.
 
 ## 2. Add the private app to Glance
 
@@ -59,7 +59,7 @@ To use the demo again, stop and remove the poller with `docker compose --profile
 
 ## 4. Add your own cinematic artwork (optional)
 
-The 189 bundled banners are original project artwork. The [local artwork guide](docs/docker-setup.md#custom-cinematic-banners) shows how to combine a PNG logo and game image you are allowed to use, render a sharp 192 × 32 banner inside Docker, and override a game without modifying the bundled pack. The app never downloads game artwork for you. Keep your source files and completed overlays out of Git.
+The 189 bundled banners use original illustrations and custom title lettering. No official game artwork or publisher logos are bundled. The [local artwork guide](docs/docker-setup.md#custom-cinematic-banners) shows how to combine a PNG logo and game image you are allowed to use, render a sharp 192 × 32 banner inside Docker, and override a game without modifying the bundled pack. The app never downloads game artwork for you. Keep your source files and completed overlays out of Git.
 
 ## If it isn’t working
 

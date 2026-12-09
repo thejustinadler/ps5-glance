@@ -14,7 +14,7 @@ For most installs, start with the commands in the [main README](../README.md). R
 
 <img src="../banners/grand-theft-auto-vi.png" alt="Grand Theft Auto VI banner" width="192" height="32">
 
-*The GTA VI banner is included in the pack and appears in the default Docker demo. The steps below replace bundled art with your own local PNG.*
+*The cinematic GTA VI banner shown here is included in the pack and appears in the default Docker demo. The steps below replace bundled art with your own local PNG.*
 
 This is optional and uses **your local image files only**. Use artwork you have permission to use. The bundled open-source art stays intact. The private files are excluded from both Git and the image build context.
 

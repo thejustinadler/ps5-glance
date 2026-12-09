@@ -13,11 +13,13 @@ A small, self-hosted service that turns your current PS5 game into a **192 × 32
 <img src="docs/game-art-previews/god-of-war-ragnarok.png" alt="God of War Ragnarök game-art preview" width="192" height="32">
 </p>
 
-*Game-art previews showing the actual game logos and imagery. These examples are not included in the downloadable fallback pack. [Artwork credits](docs/game-art-previews/README.md).*
+<p><img src="docs/game-art-previews/grand-theft-auto-vi.png" alt="Grand Theft Auto VI game-art preview" width="192" height="32"></p>
 
-**189 fallback illustrations** · [Download the fallback pack](banner-pack.zip) · [Asset credits and provenance](ASSETS.md) · [Metacritic PS5 Top 100 snapshot](docs/metacritic-ps5-top-100.json)
+**[Download all 189 game-art banners](game-art-pack.zip)** · [Install the pack with Docker](docs/docker-setup.md#install-the-game-art-pack) · [Artwork credits](docs/game-art-credits.md)
 
-[See the bundled fallback illustrations](docs/banner-gallery.png). **Want to build a banner from your own game art?** [Build a local overlay pack](docs/docker-setup.md#batch-build-local-game-art). Supply your own source images or approved banners; the builder works offline.
+These previews are the same PNGs shipped in the ZIP. The optional pack combines the actual game logos with artwork or imagery from each game. It covers the [Metacritic PS5 Top 100 snapshot](docs/metacritic-ps5-top-100.json) and additional titles.
+
+The built-in demo still works with the [189 original fallback illustrations](banner-pack.zip). [See the fallback gallery](docs/banner-gallery.png) or [build your own overlays](docs/docker-setup.md#batch-build-local-game-art).
 
 ## 1. Run the Docker demo
 
@@ -61,7 +63,7 @@ To use the demo again, stop and remove the poller with `docker compose --profile
 
 ## 4. Add your own cinematic artwork (optional)
 
-The 189 bundled banners use original illustrations and custom title lettering. No official game artwork or publisher logos are bundled. The [local artwork guide](docs/docker-setup.md#custom-cinematic-banners) shows how to combine a PNG logo and game image you are allowed to use, render a sharp 192 × 32 banner inside Docker, and override a game without modifying the bundled pack. The app never downloads game artwork for you. Keep your source files and completed overlays out of Git.
+The default Docker image uses original fallback illustrations. For real game art, [install the optional 189-banner pack](docs/docker-setup.md#install-the-game-art-pack) or supply your own artwork. The [local artwork guide](docs/docker-setup.md#custom-cinematic-banners) shows how to combine a PNG logo and game image you are allowed to use, render a sharp 192 × 32 banner inside Docker, and override a game without modifying the bundled pack. The app never downloads game artwork for you. Keep your source files and completed overlays out of Git.
 
 ## If it isn’t working
 

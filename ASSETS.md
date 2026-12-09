@@ -1,10 +1,12 @@
 # Banner assets
 
+The optional [189-banner game-art ZIP](game-art-pack.zip) is described in [its own artwork credits](docs/game-art-credits.md) and is not licensed under this repository’s MIT license. The material below describes the original fallback pack only.
+
 The public pack contains 189 original, cinematic-style illustrations with custom title lettering. Each existing title, filename, and alias is preserved. The catalog includes titles from the public [PlayStation Store download charts](https://blog.playstation.com/2026/12/07/playstation-store-november-2026s-top-downloads/) and all 100 ranked entries in the [December 9, 2026 Metacritic snapshot](docs/metacritic-ps5-top-100.json), including separately ranked editions and expansions.
 
 The redesigned banners use original, layered scenes, shaped light and shadow, and lettering optimized for the Scroll. The Grand Theft Auto VI banner depicts an original sunset cityscape. These are project illustrations, not publisher key art, game screenshots, or official logos. No private library exports, account data, fonts, or home overlays are included. Game names and marks belong to their respective owners; the project is independent and not endorsed by Sony, Glance, or game publishers.
 
-The bundled PNGs are metadata-free, still RGB images at exactly 192 × 32. The downloadable ZIP includes those same PNGs, the public title/alias manifest, these notes, and the license. The README and Docker guide preview the shipped PNGs directly.
+The bundled PNGs are metadata-free, still RGB images at exactly 192 × 32. The downloadable ZIP includes those same PNGs, the public title/alias manifest, these notes, and the license. The fallback gallery previews those shipped PNGs directly.
 
 ## Regenerate artwork
 

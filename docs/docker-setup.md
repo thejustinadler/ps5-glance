@@ -10,6 +10,20 @@ For most installs, start with the commands in the [main README](../README.md). R
 4. For live PS5 mode, follow the [token file instructions](../README.md#3-connect-your-own-ps5-account-optional). Start the `live` profile. If your Container Manager UI doesn't expose Compose profiles, use the Docker Compose CLI on your NAS from this folder: `docker compose --profile live up -d --build`. Keep your secret local and don't copy it into the Compose file.
 5. Add the PNG in **Glance Setup → Apps → Private Apps** using width 192. Try a five-minute refresh first. If Setup rejects LAN URLs, consult the [LAN instructions](glance-lan.md). Don't expose the live renderer to the internet to make setup pass.
 
+## Install the game-art pack
+
+The [game-art ZIP](../game-art-pack.zip) contains the 189 game-art banners shown in the README, their title and alias manifest, and the artwork credits. No PlayStation account is needed for the demo.
+
+From your cloned repository, using a **new or empty** `custom-banners` directory:
+
+```sh
+mkdir -p custom-banners
+unzip -n game-art-pack.zip -d custom-banners
+docker compose -f compose.yaml -f compose.artwork.yaml up -d --build
+```
+
+If you already use personal overlays, back up your `custom-banners` folder and start with an empty directory so old files are not mixed with the new manifest. Add `--profile live` to the Compose command if your PSN poller is already configured and you want it to run. In demo mode, the default GTA VI title lets you verify the pack at `/now-playing.png` right away. Recreate the renderer with the two Compose files after changing the overlay.
+
 ## Custom cinematic banners
 
 [Building multiple game-art overlays? Use the batch builder.](#batch-build-local-game-art)

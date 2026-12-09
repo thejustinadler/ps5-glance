@@ -12,6 +12,8 @@ For most installs, start with the commands in the [main README](../README.md). R
 
 ## Custom cinematic banners
 
+[Building multiple game-art overlays? Use the batch builder.](#batch-build-local-game-art)
+
 <img src="../banners/grand-theft-auto-vi.png" alt="Grand Theft Auto VI banner" width="192" height="32">
 
 *The cinematic GTA VI banner shown here is included in the pack and appears in the default Docker demo. The steps below replace bundled art with your own local PNG.*
@@ -51,6 +53,29 @@ This is optional and uses **your local image files only**. Use artwork you have 
    For live mode, keep `MODE=live` and add `--profile live` before `up`. Use the same two `-f` flags on later updates and restarts. A matching local title overrides the bundled image; others are unchanged. To preview a specific game in demo mode, set `DEMO_TITLE` to that title in `.env` and start with the same files. After editing a PNG or manifest, restart the renderer with the same two flags.
 
 To return to shipped artwork, run `docker compose up -d --force-recreate renderer` using only the base file. Your local images are not deleted.
+
+## Batch build local game art
+
+Use artwork you have permission to use. These files stay on your machine. The builder neither contacts PSN nor fetches images from the internet.
+
+1. For each title, find its filename in the [public manifest](../banners/manifest.json). Make an input folder with that name minus `.png`, such as `artwork-input/astro-bot/`. Add `art.jpg` (or `art.png` / `art.webp`) and a transparent `logo.png`. Alternatively, put your own finished 192 × 32 PNG in that folder as `approved.png`. It takes priority and keeps its rendered RGB pixels without resizing.
+2. Optionally add a `crop.json` to a source-pair folder. For example: `{"x":0.55,"y":0.42,"dark_logo":false}`. A dark logo usually reads better with `"dark_logo":true`.
+3. Build the tool and run it with only the input and output directories mounted:
+
+   ```sh
+   mkdir -p artwork-input artwork-output
+   docker compose build renderer
+   docker compose run --rm --no-deps --user "$(id -u):$(id -g)" \
+     -v "$PWD/artwork-input:/input:ro" \
+     -v "$PWD/artwork-output:/output" \
+     --entrypoint python renderer /app/build-local-artwork.py \
+     --inputs /input --output /output/custom-banners
+   ```
+
+   Use a fresh output path each time. The output includes the correct title/alias manifest and a `missing-titles.json` report. Missing titles keep their bundled defaults; add `--require-all` to stop without producing an overlay if any of the 189 titles are missing. If Docker cannot write to the output folder, allow your mapped user to write only to that folder.
+4. Move the generated `artwork-output/custom-banners` folder into the project root. If a `custom-banners` folder already exists, rename it as a backup before switching. Start Glance with `docker compose -f compose.yaml -f compose.artwork.yaml up -d`. Keep those same files on future restarts and add `--profile live` if you use live PS5 mode.
+
+The builder does not change your source images, public banner ZIP, or base Compose setup. Never commit your source files or rendered overlays.
 
 ## Check and roll back
 

@@ -8,3 +8,4 @@
 !banners/*.png
 !banners/manifest.json
 !render-cinematic.py
+!build-local-artwork.py

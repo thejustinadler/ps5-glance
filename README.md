@@ -13,9 +13,11 @@ A small, self-hosted service that turns your current PS5 game into a **192 × 32
 <img src="banners/marvel-s-spider-man-2.png" alt="Marvel's Spider-Man 2 banner" width="192" height="32">
 </p>
 
-*Six of the redesigned 192 × 32 banners, shown at their original size. These are the same images included in the download.*
+*Six included 192 × 32 fallback illustrations, shown at their original size. These are project illustrations, not official game art.*
 
 **189 cinematic banners** · [Download the banner pack](banner-pack.zip) · [Asset credits and provenance](ASSETS.md) · [Metacritic PS5 Top 100 snapshot](docs/metacritic-ps5-top-100.json)
+
+**Want the real game logo and art?** [Build a local overlay pack](docs/docker-setup.md#batch-build-local-game-art). Supply your own source images or approved banners; the builder works offline.
 
 ## 1. Run the Docker demo
 
